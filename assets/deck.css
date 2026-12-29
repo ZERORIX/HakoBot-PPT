@@ -34,11 +34,12 @@ small,em{font-style:normal}
 .cover,.end{flex-direction:row;align-items:center}
 .cover-text{width:1010px;height:100%;display:flex;flex-direction:column;z-index:1}
 .brand{display:flex;align-items:center;gap:20px;font-weight:700;font-size:44px}
-.brand img{width:64px}
+.brand img{width:80px;padding:9px;background:#fff;border-radius:18px}
 .cover h1{margin:auto 0 40px}
 .cover .lead{max-width:900px}
 .cover .meta{margin-top:auto;font-size:var(--sm)}
-.cover .box{position:absolute;right:-60px;top:70px;width:940px}
+.mark{position:absolute;right:0;top:0;bottom:0;width:780px;background:#fff;display:grid;place-items:center}
+.mark img{width:600px}
 
 .ba{border-top:3px solid var(--ink)}
 .ba>div{display:grid;grid-template-columns:150px 1fr 1fr;gap:56px;padding:34px 0;border-bottom:1px solid var(--line);align-items:center}
@@ -170,13 +171,12 @@ td+td{border-left:8px solid #fff}
 .need p{border-top:3px solid var(--ink);padding-top:16px;font-size:27px;color:var(--mute)}
 .need b{display:block;color:var(--ink);font-size:32px}
 
-.end>div{width:980px;z-index:1}
+.end>div:first-child{width:980px;z-index:1}
 .end h2{font-size:108px}
 .end dl{margin-top:72px}
 .end dl div{display:grid;grid-template-columns:130px 1fr;padding:22px 0;border-top:2px solid #22245240;align-items:baseline}
 .end dt{font-size:var(--p)}
 .end dd{margin:0;font-weight:700;font-size:48px}
-.end .box{position:absolute;right:-60px;top:70px;width:940px}
 
 /* 控件 */
 #nav{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:18px;display:flex;background:#3a3d7e;border-radius:12px;color:#fff;z-index:9;opacity:.35;transition:opacity .2s}
@@ -207,10 +207,10 @@ td+td{border-left:8px solid #fff}
   .s,.ov .s{width:auto;height:auto;display:block;padding:var(--pad);transform:none;border-bottom:1px solid var(--line)}
   .s>*+*{margin-top:28px}
   .stack g{transform:none!important}
-  .cover-text,.end>div{width:auto;height:auto}
-  .brand{font-size:22px;gap:10px}.brand img{width:34px}
+  .cover-text,.end>div:first-child{width:auto;height:auto}
+  .brand{font-size:22px;gap:10px}.brand img{width:38px;padding:4px;border-radius:9px}
   .cover h1{margin:36px 0 18px}.cover .meta{margin-top:18px}
-  .cover .box,.end .box{position:static;display:block;width:78%;margin:24px auto 0}
+  .cover .mark,.end .mark{position:static;width:auto;padding:32px;border-radius:18px}.mark img{width:min(240px,70%)}
   .ba>div{grid-template-columns:1fr;gap:4px;padding:16px 0}.ba>.ba-h{display:none}
   .ba p:nth-child(2)::before{content:"现在："}.ba p:nth-child(3)::before{content:"之后："}
   .layers dl{margin-top:20px}.layers dl div{padding:14px 0}.layers dt{font-size:20px}
